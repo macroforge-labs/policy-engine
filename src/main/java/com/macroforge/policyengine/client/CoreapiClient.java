@@ -10,7 +10,7 @@ public class CoreapiClient {
 
     public String fetchCoreapi(String id) {
         return client.get()
-                .uri("/coreapi/" + id)
+                .uri("/v2/coreapi/" + id)
                 .retrieve()
                 .bodyToMono(String.class)
                 .block();
